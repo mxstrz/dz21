@@ -1,0 +1,84 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    background: #f9f9f9;
+    color: #333;
+}
+
+h1, h2 {
+    color: #222;
+}
+
+form {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+input[type="text"] {
+    width: 250px;
+    padding: 6px;
+    margin: 5px 0;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+}
+
+input[type="submit"] {
+    padding: 8px 15px;
+    border: none;
+    background: #0066cc;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background: #0052a3;
+}
+
+.users-block {
+    margin-top: 40px;
+    padding: 15px;
+    background: #eef;
+    border: 1px solid #99c;
+    border-radius: 6px;
+}
+
+.users-block ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.users-block li {
+    padding: 5px 0;
+    border-bottom: 1px solid #ccc;
+}
+
+/* Стилі для flash-повідомлень */
+ul.flashes {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+ul.flashes li {
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.error {
+    background-color: #d9534f; /* Червоний для помилок */
+}
+
+.success {
+    background-color: #5cb85c; /* Зелений для успіху */
+}
+
+.info {
+    background-color: #5bc0de; /* Синій для інформаційних повідомлень */
+}

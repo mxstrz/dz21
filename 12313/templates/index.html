@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Приклад форми</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h1>Отримання даних з форми</h1>
+    <hr>
+    
+    <h2>Форма реєстрації (POST-метод)</h2>
+    <form action="/submit" method="post">
+        <label for="name">Ім'я:</label><br>
+        <input type="text" id="name" name="name"><br>
+        <label for="email">Email:</label><br>
+        <input type="text" id="email" name="email"><br><br>
+        <input type="submit" value="Відправити">
+    </form>
+    <hr>
+
+    {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+            <ul class="flashes">
+            {% for category, message in messages %}
+                <li class="{{ category }}">{{ message }}</li>
+            {% endfor %}
+            </ul>
+        {% endif %}
+    {% endwith %}
+
+    <div class="users-block">
+        <h2>Всі записи з бази:</h2>
+        {% if users %}
+            <ul>
+                {% for user in users %}
+                    <li>{{ user[0] }} — {{ user[1] }}</li>
+                {% endfor %}
+            </ul>
+        {% else %}
+            <p>Записів ще немає.</p>
+        {% endif %}
+    </div>
+
+</body>
+</html>
